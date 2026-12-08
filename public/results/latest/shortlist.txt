@@ -1,3 +1,8 @@
-LTH|sepa_vcp 7 · +power_play · Entry 5 · Lead 9 · Tight 2/3 · Fund 5/5 · RSpct 93 · Consumer Discretionary · Earn 57d · RS +79
-EXEL|power_play 7 · +sepa_vcp · Entry 5 · Lead 8 · Tight 2/3 · Fund 5/5 · RSpct 88 · Health Care · Earn 47d · RS +51
-LNG|sepa_vcp 7 · +power_play · Entry 5 · Lead 8 · Tight 1/3 · Fund 3/5 · RSpct 88 · Earn 59d · RS +50
+ADPT|sepa_vcp 8 · +power_play · Entry 5 · Lead 11 · Tight 2/3 · Fund 5/5 · RSpct 96 · Health Care · Earn 42d · RS +108
+LTH|sepa_vcp 7 · +power_play · Entry 5 · Lead 8 · Tight 2/3 · Fund 5/5 · RSpct 93 · Consumer Discretionary · Earn 55d · RS +79
+CBRL|power_play 7 · +sepa_vcp · Entry 5 · Lead 11 · Tight 2/3 · Fund 2/5 · RSpct 98 · Consumer Discretionary · Earn 61d · RS +165
+AXGN|sepa_vcp 7 · Entry 6 · Lead 8 · Tight 2/3 · Fund 1/5 · RSpct 94 · Earn 55d · RS +83
+VRNS|power_play 7 · +sepa_vcp · Entry 5 · Lead 9 · Tight 3/3 · Fund 1/5 · RSpct 91 · Earn 45d · RS +59
+ASND|power_play 7 · +sepa_vcp · Entry 5 · Lead 8 · Tight 2/3 · RSpct 79 · Health Care · RS +30
+MSGK|sepa_vcp 7 · +power_play · Entry 5 · Lead 8 · Tight 2/3 · RSpct 95 · Communication Services · Earn 45d · RS +86
+DHT|sepa_vcp 7 · +power_play · Entry 5 · Lead 8 · Tight 2/3 · RSpct 96 · Earn 41d · RS +112

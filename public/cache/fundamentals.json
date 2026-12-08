@@ -216,16 +216,16 @@
     "sample_quarters": 12
   },
   "ADPT": {
-    "_ts": 1790015359.3928814,
-    "earnings_accelerating": false,
-    "fundamental_score": 4,
-    "latest_period": "Q4 2025",
-    "net_income_qoq_growth": -242.24806201550388,
-    "net_income_yoy_growth": 59.69666389647394,
-    "revenue_accelerating": false,
-    "revenue_qoq_growth": -23.721707298905002,
-    "revenue_yoy_growth": 51.03773783686971,
-    "sample_quarters": 8
+    "_ts": 1796698333.0130095,
+    "earnings_accelerating": true,
+    "fundamental_score": 5,
+    "latest_period": "Q3 2026",
+    "net_income_qoq_growth": 109.40484568211521,
+    "net_income_yoy_growth": 111.66786193133984,
+    "revenue_accelerating": true,
+    "revenue_qoq_growth": 17.258535630930915,
+    "revenue_yoy_growth": 80.68698180251965,
+    "sample_quarters": 7
   },
   "AEHR": {
     "_ts": 1790792695.91424,
@@ -740,7 +740,7 @@
     "sample_quarters": 0
   },
   "ASND": {
-    "_ts": 1783439185.724037,
+    "_ts": 1796698333.0130095,
     "earnings_accelerating": null,
     "fundamental_score": 0,
     "latest_period": null,
@@ -907,12 +907,12 @@
     "sample_quarters": 9
   },
   "AXGN": {
-    "_ts": 1782743309.9613972,
+    "_ts": 1796698333.0130095,
     "earnings_accelerating": false,
     "fundamental_score": 1,
     "latest_period": "Q4 2025",
-    "net_income_qoq_growth": -1958.1920903954804,
-    "net_income_yoy_growth": -3023.5555555555557,
+    "net_income_qoq_growth": -732.5446898002103,
+    "net_income_yoy_growth": -5447.111111111111,
     "revenue_accelerating": false,
     "revenue_qoq_growth": -0.29626177557338096,
     "revenue_yoy_growth": 21.25088553790102,
@@ -1626,16 +1626,16 @@
     "sample_quarters": 0
   },
   "CBRL": {
-    "_ts": 1791920918.854373,
-    "earnings_accelerating": true,
-    "fundamental_score": 3,
-    "latest_period": "Q3 2026",
-    "net_income_qoq_growth": 3239.3915756630263,
-    "net_income_yoy_growth": 565.3875421241439,
+    "_ts": 1796698333.0130095,
+    "earnings_accelerating": false,
+    "fundamental_score": 2,
+    "latest_period": "Q4 2026",
+    "net_income_qoq_growth": -71.49330779472565,
+    "net_income_yoy_growth": 80.69292271246668,
     "revenue_accelerating": true,
-    "revenue_qoq_growth": -8.853280171738776,
-    "revenue_yoy_growth": -2.419184100546423,
-    "sample_quarters": 7
+    "revenue_qoq_growth": 6.51832844850615,
+    "revenue_yoy_growth": -2.1505537384981066,
+    "sample_quarters": 12
   },
   "CBZ": {
     "_ts": 1788886903.9248078,
@@ -2608,7 +2608,7 @@
     "sample_quarters": 0
   },
   "DHT": {
-    "_ts": 1791312689.0352993,
+    "_ts": 1796698333.0130095,
     "earnings_accelerating": null,
     "fundamental_score": 0,
     "latest_period": null,
@@ -9508,16 +9508,16 @@
     "sample_quarters": 9
   },
   "VRNS": {
-    "_ts": 1793299995.3200607,
+    "_ts": 1796698333.0130095,
     "earnings_accelerating": true,
-    "fundamental_score": 3,
-    "latest_period": "Q1 2026",
-    "net_income_qoq_growth": -32.68766876687669,
-    "net_income_yoy_growth": -2.9930413883687788,
+    "fundamental_score": 1,
+    "latest_period": "Q3 2026",
+    "net_income_qoq_growth": -5.23891130002792,
+    "net_income_yoy_growth": -31.689848140763456,
     "revenue_accelerating": true,
-    "revenue_qoq_growth": -0.14016346636365196,
-    "revenue_yoy_growth": 26.903821203169564,
-    "sample_quarters": 9
+    "revenue_qoq_growth": 4.576529808804453,
+    "revenue_yoy_growth": 11.63182972211596,
+    "sample_quarters": 11
   },
   "VRSN": {
     "_ts": 1793212848.1621344,
