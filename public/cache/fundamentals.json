@@ -96,16 +96,16 @@
     "sample_quarters": 6
   },
   "ABNB": {
-    "_ts": 1787060387.823983,
+    "_ts": 1796875047.1161587,
     "earnings_accelerating": false,
-    "fundamental_score": 0,
-    "latest_period": "Q4 2025",
-    "net_income_qoq_growth": -75.18195050946143,
-    "net_income_yoy_growth": -26.030368763557487,
-    "revenue_accelerating": true,
-    "revenue_qoq_growth": -32.16117216117216,
-    "revenue_yoy_growth": 12.01612903225806,
-    "sample_quarters": 8
+    "fundamental_score": 2,
+    "latest_period": "Q3 2026",
+    "net_income_qoq_growth": 98.03921568627452,
+    "net_income_yoy_growth": 18.128654970760238,
+    "revenue_accelerating": false,
+    "revenue_qoq_growth": 34.95011086474502,
+    "revenue_yoy_growth": 30.466237942122177,
+    "sample_quarters": 7
   },
   "ACA": {
     "_ts": 1789059408.5696871,

@@ -1,4 +1,1 @@
-VRNS|power_play 7 · +sepa_vcp · Entry 6 · Lead 9 · Tight 3/3 · Fund 1/5 · RSpct 88 · Technology · Earn 45d · RS +51
-LNG|power_play 7 · +sepa_vcp · Entry 6 · Lead 8 · Tight 2/3 · Fund 3/5 · RSpct 90 · Energy · Earn 57d · RS +57
-ADPT|power_play 6 · +sepa_vcp · Entry 5 · Lead 11 · Tight 1/3 · Fund 5/5 · RSpct 96 · Health Care · Earn 42d · RS +105
-DHT|power_play 6 · +sepa_vcp · Entry 5 · Lead 8 · Tight 2/3 · RSpct 97 · Energy · Earn 41d · RS +112
+ABNB|power_play 7 · +sepa_vcp · Entry 5 · Lead 8 · Tight 2/3 · Fund 2/5 · RSpct 85 · Earn 45d · RS +44

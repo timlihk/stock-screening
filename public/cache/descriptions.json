@@ -43,6 +43,17 @@
     "summary": "Ameris Bancorp operates as the bank holding company for Ameris Bank that provides various banking services to retail and commercial customers. It operates through four segments: Banking Division, Retail Mortgage Division, Warehouse Lending Division, and Premium Finance Division. The company offers commercial and retail checking, interest-bearing savings, money market, individual retirement, and certificates of deposit accounts. It also provides commercial real estate, residential real estate mortgage, agricultural, and commercial and industrial loans; consumer loans, including home improvement and home equity loans, as well as loans secured by savings accounts and personal credit lines. In addition, the company originates, administers, and services commercial insurance premium loans; equipment finance loans; and small business administration loans. Further, it operates full-service domestic banking offices, and mortgage and loan production offices. Ameris Bancorp was founded in 1971 and is headquartered in Atlanta, Georgia.",
     "website": "https://www.amerisbank.com"
   },
+  "ABNB": {
+    "_ts": 1796875053.0448658,
+    "country": "United States",
+    "employees": 8200,
+    "industry": "Travel Services",
+    "marketCap": 113130389504,
+    "name": "Airbnb, Inc.",
+    "sector": "Consumer Cyclical",
+    "summary": "Airbnb, Inc., together with its subsidiaries, operates a platform for stays, experiences, and services worldwide. The company's marketplace connects hosts and guests online or through mobile devices to book spaces, experiences, and services. It also offers gift cards. The company was formerly known as AirBed & Breakfast, Inc. and changed its name to Airbnb, Inc. in November 2010. Airbnb, Inc. was founded in 2007 and is headquartered in San Francisco, California.",
+    "website": "https://www.airbnb.com"
+  },
   "ABVX": {
     "_ts": 1782140732.2803874,
     "country": "France",
@@ -779,6 +790,17 @@
     "sector": "Healthcare",
     "summary": "Bristol-Myers Squibb Company discovers, develops, licenses, manufactures, markets, distributes, and sells biopharmaceutical products worldwide. The company offers products for oncology, hematology, immunology, cardiovascular, and neuroscience indications. Its products include Opdivo for anti-cancer indications; Opdivo Qvantig, a subcutaneous PD-1 inhibitor for solid tumors; Orencia for active rheumatoid arthritis and psoriatic arthritis; Yervoy for the treatment of unresectable or metastatic melanoma; Reblozyl to treat anemia; Breyanzi for the treatment of relapsed or refractory large B-cell lymphoma; Opdualag to treat unresectable or metastatic melanoma; and Camzyos for the treatment of symptomatic obstructive HCM. The company also offers Zeposia to treat relapsing forms of multiple sclerosis; Abecma for the treatment of patients with relapsed or refractory multiple myeloma; Sotyktu to treat moderate-to-severe plaque psoriasis; Krazati for the treatment of KRASG12C-mutated locally advanced or metastatic non-small cell lung cancer (NSCLC); and Cobenfy to treat schizophrenia. In addition, it offers Eliquis for the reduction of risk of stroke/systemic embolism and for the treatment of DVT/PE; Revlimid, an oral immunomodulatory drug for multiple myeloma; Pomalyst/Imnovid for multiple myeloma; Sprycel for Philadelphia chromosome-positive chronic myeloid leukemia; and Abraxane to treat breast cancer. Further, the company provides Augtyro for the treatment of locally advanced or metastatic ROS1-positive NSCLC, as well as NSCLC and pancreatic cancer. It sells its products to wholesalers, distributors, specialty pharmacies, retailers, hospitals, clinics, and government agencies. The company has a strategic collaboration with Arcus Biosciences, Inc. to develop a treatment regimen that delivers tumor control in kidney cancer. The company was formerly known as Bristol-Myers Company. The company was founded in 1887 and is headquartered in Princeton, New Jersey.",
     "website": "https://www.bms.com"
+  },
+  "BNAI": {
+    "_ts": 1796875055.2312133,
+    "country": "United States",
+    "employees": 88,
+    "industry": "Software - Infrastructure",
+    "marketCap": 129826792,
+    "name": "Brand Engagement Network, Inc.",
+    "sector": "Technology",
+    "summary": "Brand Engagement Network, Inc. operates as an engagement AI company. It provides conversational AI solutions that are built on proprietary Engagement Language Model (ELM) processing, multisensory awareness, sentiment, and environmental analysis, as well as real-time individuation and personalization capabilities for chat, voice, and AI avatars. The company also provides enterprise software for advertising sales, scheduling, and monetization for media companies. It serves hospitality, healthcare, automotive, transportation and mobility, advertising, and media industries through direct sales force and channel partners. The company was formerly known as Blockchain Exchange Network Inc. and changed its name to Brand Engagement Network, Inc. in April 2023. Brand Engagement Network, Inc. was founded in 2018 and is based in Wilmington, Delaware.",
+    "website": "https://www.brandengagementnetwork.com"
   },
   "BNO": {
     "_ts": 1790358458.0466,
